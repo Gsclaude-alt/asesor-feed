@@ -1,0 +1,18 @@
+{
+ "source": "data912",
+ "fetcher": "github-actions feed.yml v1",
+ "panels_ok": 9,
+ "errors": {},
+ "sha256": {
+  "arg_stocks": "bd921c20027bb790",
+  "arg_cedears": "4734304222e494eb",
+  "arg_bonds": "8b81ae35e964b957",
+  "arg_corp": "496a234cc387e5ef",
+  "arg_notes": "0ec2f1fdff0b8e60",
+  "usa_stocks": "b00c9c00d36fdadc",
+  "usa_adrs": "6de2275d38a0f5f1",
+  "mep": "4f53cda18c2baa0c",
+  "ccl": "4f53cda18c2baa0c"
+ },
+ "fetched_at": "2026-12-25T22:48:47-03:00"
+}
